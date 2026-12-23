@@ -13,3 +13,16 @@ This repository has the **downloads** only. Get the latest version from
 - `remote-mixer-firefox.xpi` — browser extension for Firefox and its forks.
 
 The `ad/` folder is the banner page that the app shows in an isolated frame.
+
+## Privacy
+
+- **Crash reports** are off until you turn them on (the mixer page asks one time; change it in the tray
+  menu, **Send crash reports**, or tap **Connected** in the mixer, then **Crash reports**).
+  When they are on and Remote Mixer crashes, it sends a short report to `crashes.bashfulbuck.dev`
+  the next time it starts. A report has: the versions of Remote Mixer and Windows, the processor type,
+  the graphics card and its driver version, the type of error and the place in the code, how long the
+  app ran, and fixed words for what it was doing. It has no names, no files or folders, no app or tab
+  titles, no IP, web or email addresses, no pairing code, and no ID of you, your PC or your phone.
+  When you turn crash reports off, the reports that wait are deleted.
+- **Updates**: the app asks GitHub for the latest release (no login, no personal data).
+- The mixer works on your network (or your Tailscale network). There are no accounts.
